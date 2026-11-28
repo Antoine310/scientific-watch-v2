@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-28 | [How the spectre and meltdown hacks really worked](historical/2019/03.md) | Bibliographie historique |
 | 2026-11-28 | [Processor Hardware Security Vulnerabilities and their Detection by Unique Program Execution Checking](historical/2019/03.md) | Bibliographie historique |
 | 2026-11-28 | [SACHa: Self-Attestation of Configurable Hardware](historical/2019/03.md) | Bibliographie historique |
 | 2026-11-28 | [Architectures for Security: A comparative analysis of hardware security features in Intel SGX and ARM TrustZone *(date indicative)*](historical/2019/03.md) | Bibliographie historique |
 | 2026-11-28 | [SMoTherSpectre: exploiting speculative execution through port contention](historical/2019/03.md) | Bibliographie historique |
-| 2026-11-28 | [SPOILER: Speculative Load Hazards Boost Rowhammer and Cache Attacks](historical/2019/03.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
