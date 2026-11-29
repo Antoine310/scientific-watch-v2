@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-29 | [Design of a Generic Security Interface for RISC-V Processors and its Applications *(date indicative)*](historical/2018/11.md) | Bibliographie historique |
 | 2026-11-29 | [Return of the Hidden Number Problem.](historical/2018/11.md) | Bibliographie historique |
 | 2026-11-29 | [Covert Timing Channels Exploiting Cache Coherence Hardware: Characterization and Defense](historical/2018/11.md) | Bibliographie historique |
 | 2026-11-29 | [RAGuard](historical/2018/11.md) | Bibliographie historique |
 | 2026-11-29 | [GARUDA: Designing Energy-Efficient Hardware Monitors From High-Level Policies for Secure Information Flow *(date indicative)*](historical/2018/11.md) | Bibliographie historique |
-| 2026-11-29 | [Robust Website Fingerprinting Through the Cache Occupancy Channel](historical/2018/11.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
