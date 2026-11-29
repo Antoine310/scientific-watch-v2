@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-29 | [SPECTECTOR: Principled Detection of Speculative Information Flows](historical/2018/12.md) | Bibliographie historique |
+| 2026-11-29 | [When a Patch is Not Enough - HardFails: Software-Exploitable Hardware Bugs](historical/2018/12.md) | Bibliographie historique |
+| 2026-11-29 | [Divide et Impera: MemoryRanger Runs Drivers in Isolated Kernel Spaces](historical/2018/12.md) | Bibliographie historique |
 | 2026-11-29 | [Spy Cartel: Parallelizing Evict+Time-Based Cache Attacks on Last-Level Caches](historical/2019/01.md) | Bibliographie historique |
 | 2026-11-29 | [DTrace: fine-grained and efficient data integrity checking with hardware instruction tracing](historical/2019/01.md) | Bibliographie historique |
-| 2026-11-29 | [Hardware-Enhanced Protection for the Runtime Data Security in Embedded Systems](historical/2019/01.md) | Bibliographie historique |
-| 2026-11-29 | [Reconfigurable RISC-V Secure Processor And SoC Integration *(date indicative)*](historical/2019/02.md) | Bibliographie historique |
-| 2026-11-29 | [Breaking the Trust Dependence on Third Party Processes for Reconfigurable Secure Hardware](historical/2019/02.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
