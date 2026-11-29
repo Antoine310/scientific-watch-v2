@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-29 | [Hardware-Based Protection for Data Security at Run-Time on Embedded Systems](historical/2018/12.md) | Bibliographie historique |
+| 2026-11-29 | [Remote Attestation via Self-Measurement](historical/2018/12.md) | Bibliographie historique |
+| 2026-11-29 | [Hardware security and safety (Secafy) research streams being pursued by an international collaborative team, are all aimed at improving the resiliency of VLSI electronic devices against unwanted environmental disturbances and even against intentional side channel attacks, to create a safe and robust digitally-connected world](historical/2018/12.md) | Bibliographie historique |
 | 2026-11-29 | [Analyzing Cache Side Channels Using Deep Neural Networks](historical/2018/12.md) | Bibliographie historique |
 | 2026-11-29 | [SPECTECTOR: Principled Detection of Speculative Information Flows](historical/2018/12.md) | Bibliographie historique |
-| 2026-11-29 | [When a Patch is Not Enough - HardFails: Software-Exploitable Hardware Bugs](historical/2018/12.md) | Bibliographie historique |
-| 2026-11-29 | [Divide et Impera: MemoryRanger Runs Drivers in Isolated Kernel Spaces](historical/2018/12.md) | Bibliographie historique |
-| 2026-11-29 | [Spy Cartel: Parallelizing Evict+Time-Based Cache Attacks on Last-Level Caches](historical/2019/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
