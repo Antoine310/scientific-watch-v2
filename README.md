@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-29 | [Reconfigurable RISC-V Secure Processor And SoC Integration *(date indicative)*](historical/2019/02.md) | Bibliographie historique |
 | 2026-11-29 | [Breaking the Trust Dependence on Third Party Processes for Reconfigurable Secure Hardware](historical/2019/02.md) | Bibliographie historique |
 | 2026-11-29 | [HCIC: Hardware-Assisted Control-Flow Integrity Checking *(date indicative)*](historical/2019/02.md) | Bibliographie historique |
 | 2026-11-29 | [Statistical Model Checking for Hyperproperties](historical/2019/02.md) | Bibliographie historique |
 | 2026-11-28 | [FIXER: Flow Integrity Extensions for Embedded RISC-V](historical/2019/03.md) | Bibliographie historique |
-| 2026-11-28 | [Zipper Stack: Shadow Stacks Without Shadow](historical/2019/02.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
