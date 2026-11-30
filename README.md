@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-11-29 | [Design of a Generic Security Interface for RISC-V Processors and its Applications *(date indicative)*](historical/2018/11.md) | Bibliographie historique |
-| 2026-11-29 | [Return of the Hidden Number Problem.](historical/2018/11.md) | Bibliographie historique |
-| 2026-11-29 | [Covert Timing Channels Exploiting Cache Coherence Hardware: Characterization and Defense](historical/2018/11.md) | Bibliographie historique |
-| 2026-11-29 | [RAGuard](historical/2018/11.md) | Bibliographie historique |
-| 2026-11-29 | [GARUDA: Designing Energy-Efficient Hardware Monitors From High-Level Policies for Secure Information Flow *(date indicative)*](historical/2018/11.md) | Bibliographie historique |
+| 2026-11-30 | [Theory and Practice of Finding Eviction Sets](historical/2018/10.md) | Bibliographie historique |
+| 2026-11-30 | [Security Analysis of Deep Neural Networks Operating in the Presence of Cache Side-Channel Attacks](historical/2018/10.md) | Bibliographie historique |
+| 2026-11-30 | [Interface-Based Side Channel Attack Against Intel SGX](historical/2018/10.md) | Bibliographie historique |
+| 2026-11-30 | [Privado: Practical and Secure DNN Inference with Enclaves](historical/2018/10.md) | Bibliographie historique |
+| 2026-11-30 | [S-FaaS: Trustworthy and Accountable Function-as-a-Service using Intel SGX](historical/2018/10.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
