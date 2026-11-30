@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-30 | [Unveiling Hardware-based Data Prefetcher, a Hidden Source of Information Leakage](historical/2018/10.md) | Bibliographie historique |
 | 2026-11-30 | [Theory and Practice of Finding Eviction Sets](historical/2018/10.md) | Bibliographie historique |
 | 2026-11-30 | [Security Analysis of Deep Neural Networks Operating in the Presence of Cache Side-Channel Attacks](historical/2018/10.md) | Bibliographie historique |
 | 2026-11-30 | [Interface-Based Side Channel Attack Against Intel SGX](historical/2018/10.md) | Bibliographie historique |
 | 2026-11-30 | [Privado: Practical and Secure DNN Inference with Enclaves](historical/2018/10.md) | Bibliographie historique |
-| 2026-11-30 | [S-FaaS: Trustworthy and Accountable Function-as-a-Service using Intel SGX](historical/2018/10.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
