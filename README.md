@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-30 | [CANAL: a cache timing analysis framework via LLVM transformation](historical/2018/09.md) | Bibliographie historique |
 | 2026-11-30 | [Survey of Microarchitectural Side and Covert Channels, Attacks, and Defenses](historical/2018/09.md) | Bibliographie historique |
 | 2026-11-30 | [PrivateZone: Providing a Private Execution Environment Using ARM TrustZone](historical/2018/09.md) | Bibliographie historique |
 | 2026-11-30 | [CIDPro: Custom Instructions for Dynamic Program Diversification](historical/2018/09.md) | Bibliographie historique |
 | 2026-11-30 | [Quantitative Analysis of Timing Channel Security in Cryptographic Hardware Design](historical/2018/09.md) | Bibliographie historique |
-| 2026-11-30 | [RTTV: a dynamic CFI measurement tool based on TPM *(date indicative)*](historical/2018/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
