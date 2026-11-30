@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-30 | [Fast and Secure Implementation of Modular Exponentiation for Mitigating Fine-Grained Cache Attacks](historical/2018/08.md) | Bibliographie historique |
 | 2026-11-30 | [Mitigating Branch-Shadowing Attacks on Intel SGX using Control Flow Randomization](historical/2018/08.md) | Bibliographie historique |
 | 2026-11-30 | [MicroWalk: A Framework for Finding Side Channels in Binaries](historical/2018/08.md) | Bibliographie historique |
 | 2026-11-30 | [StreamBox-TZ: Secure Stream Analytics at the Edge with TrustZone](historical/2018/08.md) | Bibliographie historique |
 | 2026-11-30 | [Cache Telepathy: Leveraging Shared Resource Attacks to Learn DNN Architectures](historical/2018/08.md) | Bibliographie historique |
-| 2026-11-30 | [Customized Instructions for Protection Against Memory Integrity Attacks *(date indicative)*](historical/2018/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
