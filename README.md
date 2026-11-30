@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-11-30 | [A Control Flow Integrity Checking Technique Based on Hardware Support](historical/2018/10.md) | Bibliographie historique |
-| 2026-11-30 | [Unveiling Hardware-based Data Prefetcher, a Hidden Source of Information Leakage](historical/2018/10.md) | Bibliographie historique |
-| 2026-11-30 | [Theory and Practice of Finding Eviction Sets](historical/2018/10.md) | Bibliographie historique |
-| 2026-11-30 | [Security Analysis of Deep Neural Networks Operating in the Presence of Cache Side-Channel Attacks](historical/2018/10.md) | Bibliographie historique |
-| 2026-11-30 | [Interface-Based Side Channel Attack Against Intel SGX](historical/2018/10.md) | Bibliographie historique |
+| 2026-11-30 | [CIDPro: Custom Instructions for Dynamic Program Diversification](historical/2018/09.md) | Bibliographie historique |
+| 2026-11-30 | [Quantitative Analysis of Timing Channel Security in Cryptographic Hardware Design](historical/2018/09.md) | Bibliographie historique |
+| 2026-11-30 | [RTTV: a dynamic CFI measurement tool based on TPM *(date indicative)*](historical/2018/09.md) | Bibliographie historique |
+| 2026-11-30 | [Fidelius: Protecting User Secrets from Compromised Browsers](historical/2018/09.md) | Bibliographie historique |
+| 2026-11-30 | [Hardware Architecture Implemented on FPGA for Protecting Cryptographic Keys against Side-Channel Attacks](historical/2018/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
