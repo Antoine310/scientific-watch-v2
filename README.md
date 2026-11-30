@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-30 | [Customized Instructions for Protection Against Memory Integrity Attacks *(date indicative)*](historical/2018/09.md) | Bibliographie historique |
+| 2026-11-30 | [Design and Implementation of a Dynamic Information Flow Tracking Architecture to Secure a RISC-V Core for IoT Applications *(date indicative)*](historical/2018/09.md) | Bibliographie historique |
+| 2026-11-30 | [Anatomy of Memory Corruption Attacks and Mitigations in Embedded Systems *(date indicative)*](historical/2018/09.md) | Bibliographie historique |
 | 2026-11-30 | [CANAL: a cache timing analysis framework via LLVM transformation](historical/2018/09.md) | Bibliographie historique |
 | 2026-11-30 | [Survey of Microarchitectural Side and Covert Channels, Attacks, and Defenses](historical/2018/09.md) | Bibliographie historique |
-| 2026-11-30 | [PrivateZone: Providing a Private Execution Environment Using ARM TrustZone](historical/2018/09.md) | Bibliographie historique |
-| 2026-11-30 | [CIDPro: Custom Instructions for Dynamic Program Diversification](historical/2018/09.md) | Bibliographie historique |
-| 2026-11-30 | [Quantitative Analysis of Timing Channel Security in Cryptographic Hardware Design](historical/2018/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
