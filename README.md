@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-11-30 | [On-chip Data Security Against Untrustworthy Software and Hardware IPs in Embedded Systems *(date indicative)*](historical/2018/07.md) | Bibliographie historique |
+| 2026-11-30 | [Robust Timing Attack Countermeasure on Virtual Hardware *(date indicative)*](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [ret2spec: Speculative Execution Using Return Stack Buffers](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [Speculative Buffer Overflows: Attacks and Defenses](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [Adversarial Symbolic Execution for Detecting Concurrency-Related Cache Timing Leaks](historical/2018/07.md) | Bibliographie historique |
-| 2026-11-30 | [Partitioned security processor architecture on FPGA platform](historical/2018/07.md) | Bibliographie historique |
-| 2026-11-30 | [A Comprehensive Side-Channel Information Leakage Analysis of an In-Order RISC CPU Microarchitecture](historical/2018/08.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
