@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-01 | [Are Timing-Based Side-Channel Attacks Feasible in Shared, Modern Computing Hardware?](historical/2018/04.md) | Bibliographie historique |
+| 2026-12-01 | [Cache-based side-channel attacks detection through Intel Cache Monitoring Technology and Hardware Performance Counters *(date indicative)*](historical/2018/04.md) | Bibliographie historique |
 | 2026-12-01 | [PULP: Inner-process Isolation based on the Program Counter and Data Memory Address](historical/2018/04.md) | Bibliographie historique |
 | 2026-12-01 | [On the Simulation of Processors Enhanced for Security in Virtualization](historical/2018/04.md) | Bibliographie historique |
 | 2026-12-01 | [CacheQuote: Efficiently Recovering Long-term Secrets of SGX EPID via Cache Attacks](historical/2018/05.md) | Bibliographie historique |
-| 2026-12-01 | [Hardware Masking, Revisited](historical/2018/05.md) | Bibliographie historique |
-| 2026-12-01 | [Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors](historical/2026/08.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
