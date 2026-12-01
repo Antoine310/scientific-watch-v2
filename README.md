@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-01 | [Flexible Hardware-Managed Isolated Execution: Architecture, Software Support and Applications](historical/2018/05.md) | Bibliographie historique |
-| 2026-12-01 | [You Shall Not Bypass: Employing data dependencies to prevent Bounds Check Bypass](historical/2018/05.md) | Bibliographie historique |
-| 2026-12-01 | [SGX-Aware Container Orchestration for Heterogeneous Clusters](historical/2018/05.md) | Bibliographie historique |
-| 2026-12-01 | [Overhead analysis of the utilization of hardware assisted virtualization for protecting guest operating system applications](historical/2018/05.md) | Bibliographie historique |
-| 2026-12-01 | [Design and Implementation of a Reconfigurable Cryptographic Coprocessor with Multiple Side-Channel Attacks Countermeasures](historical/2018/06.md) | Bibliographie historique |
+| 2026-12-01 | [Spectre on RISC-V Silicon: Attacks and Defenses on Commercial Out-of-Order Processors](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-01 | [UncoreBleed: AEX-Free, High-Resolution, and Low-Noise Side-Channel Attacks on SGX Enclaved Execution](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-01 | [STALEUS: Breaking AMD SEV-SNP via Memory Incoherence](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-01 | [PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks *(date indicative)*](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-01 | [Architectural support for attestation: Custom ISA extensions for secure IoT devices](historical/2026/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
