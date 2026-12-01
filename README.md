@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-01 | [Flexible Hardware-Managed Isolated Execution: Architecture, Software Support and Applications](historical/2018/05.md) | Bibliographie historique |
+| 2026-12-01 | [You Shall Not Bypass: Employing data dependencies to prevent Bounds Check Bypass](historical/2018/05.md) | Bibliographie historique |
+| 2026-12-01 | [SGX-Aware Container Orchestration for Heterogeneous Clusters](historical/2018/05.md) | Bibliographie historique |
+| 2026-12-01 | [Overhead analysis of the utilization of hardware assisted virtualization for protecting guest operating system applications](historical/2018/05.md) | Bibliographie historique |
 | 2026-12-01 | [Design and Implementation of a Reconfigurable Cryptographic Coprocessor with Multiple Side-Channel Attacks Countermeasures](historical/2018/06.md) | Bibliographie historique |
-| 2026-12-01 | [Reconciling remote attestation and safety-critical operation on simple IoT devices](historical/2018/06.md) | Bibliographie historique |
-| 2026-12-01 | [Securing Embedded Networks through Secure Collective Attestation](historical/2018/06.md) | Bibliographie historique |
-| 2026-12-01 | [OS-level Software & Hardware Attacks and Defenses](historical/2018/06.md) | Bibliographie historique |
-| 2026-12-01 | [Hardware-Based Data Protection/Isolation at Runtime in Ada Code for Microcontrollers](historical/2018/06.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
