@@ -11,22 +11,17 @@
 
 ### Google Scholar et veille scientifique
 
-| Ajout | Publication | Source |
-| --- | --- | --- |
-| 2026-11-29 | [Mjolnir: Finding and Reproducing Vulnerabilities in Root-of-Trust Firmware and RTL with Project-Grounded Agents](reports/2026/week-48.md) | Rapport hebdomadaire |
-| 2026-11-29 | [Security Analysis Framework of Transient Execution Attacks on Out-of-Order Processors](reports/2026/week-48.md) | Rapport hebdomadaire |
-| 2026-11-29 | [A RISC-V Memory Encryption Framework for Confidential Computing](reports/2026/week-48.md) | Rapport hebdomadaire |
-| 2026-11-29 | [On the Detection and Mitigation of Cache Logic Side Channel Attacks](reports/2026/week-48.md) | Rapport hebdomadaire |
+Aucune nouvelle publication identifiable cette semaine.
 
 ### Bibliographie historique
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-01 | [Distributed Memory Integrity Trees](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [On-chip Data Security Against Untrustworthy Software and Hardware IPs in Embedded Systems *(date indicative)*](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [Robust Timing Attack Countermeasure on Virtual Hardware *(date indicative)*](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [ret2spec: Speculative Execution Using Return Stack Buffers](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [Speculative Buffer Overflows: Attacks and Defenses](historical/2018/07.md) | Bibliographie historique |
-| 2026-11-30 | [Adversarial Symbolic Execution for Detecting Concurrency-Related Cache Timing Leaks](historical/2018/07.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
