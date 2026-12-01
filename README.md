@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-01 | [Eliminating Timing Side-Channel Leaks using Program Repair](historical/2018/06.md) | Bibliographie historique |
 | 2026-12-01 | [Distributed Memory Integrity Trees](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [On-chip Data Security Against Untrustworthy Software and Hardware IPs in Embedded Systems *(date indicative)*](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [Robust Timing Attack Countermeasure on Virtual Hardware *(date indicative)*](historical/2018/07.md) | Bibliographie historique |
 | 2026-11-30 | [ret2spec: Speculative Execution Using Return Stack Buffers](historical/2018/07.md) | Bibliographie historique |
-| 2026-11-30 | [Speculative Buffer Overflows: Attacks and Defenses](historical/2018/07.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
