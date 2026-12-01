@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-01 | [Reconciling remote attestation and safety-critical operation on simple IoT devices](historical/2018/06.md) | Bibliographie historique |
 | 2026-12-01 | [Securing Embedded Networks through Secure Collective Attestation](historical/2018/06.md) | Bibliographie historique |
 | 2026-12-01 | [OS-level Software & Hardware Attacks and Defenses](historical/2018/06.md) | Bibliographie historique |
 | 2026-12-01 | [Hardware-Based Data Protection/Isolation at Runtime in Ada Code for Microcontrollers](historical/2018/06.md) | Bibliographie historique |
 | 2026-12-01 | [Eliminating Timing Side-Channel Leaks using Program Repair](historical/2018/06.md) | Bibliographie historique |
-| 2026-12-01 | [Distributed Memory Integrity Trees](historical/2018/07.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
