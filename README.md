@@ -11,17 +11,19 @@
 
 ### Google Scholar et veille scientifique
 
-Aucune nouvelle publication identifiable cette semaine.
+| Ajout | Publication | Source |
+| --- | --- | --- |
+| 2026-12-02 | [Implementation of the physical memory protection unit and cryptographic acceleration for trusted execution environments in a high-performance out-of-order RISC-V …](scholar/README.md) | Google Scholar |
 
 ### Bibliographie historique
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-02 | [Hardware-Based Trusted Computing Architectures for Isolation and Attestation](historical/2018/03.md) | Bibliographie historique |
+| 2026-12-02 | [The Secure Machine: Efficient Secure Execution On Untrusted Platforms](historical/2018/03.md) | Bibliographie historique |
+| 2026-12-02 | [Migrating SGX Enclaves with Persistent State](historical/2018/03.md) | Bibliographie historique |
 | 2026-12-02 | [Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption *(date indicative)*](historical/2025/08.md) | Bibliographie historique |
 | 2026-12-02 | [Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory](historical/2017/08.md) | Bibliographie historique |
-| 2026-12-01 | [Are Timing-Based Side-Channel Attacks Feasible in Shared, Modern Computing Hardware?](historical/2018/04.md) | Bibliographie historique |
-| 2026-12-01 | [Cache-based side-channel attacks detection through Intel Cache Monitoring Technology and Hardware Performance Counters *(date indicative)*](historical/2018/04.md) | Bibliographie historique |
-| 2026-12-01 | [PULP: Inner-process Isolation based on the Program Counter and Data Memory Address](historical/2018/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
