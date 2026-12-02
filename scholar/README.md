@@ -18,5 +18,6 @@
 
 | Score | Publication | Lien |
 | ---: | --- | --- |
+| 74/100 | Implementation of the physical memory protection unit and cryptographic acceleration for trusted execution environments in a high-performance out-of-order RISC-V … | [Lire](https://upcommons.upc.edu/bitstreams/5b194fa9-2b4e-4307-abad-72bc4134de75/download) |
 | 65/100 | GhostAccess: Attacking the GPU on the Multi-tenant Cloud via CPU LLC under Unified Memory | [Lire](https://www.shinan.info/wp-content/uploads/2026/10/micro2026-dan.pdf) |
 | 65/100 | Reverse Engineering and Systematic Evaluation of Prefetcher-Based Security Vulnerabilities in Commercial RISC-V Processors | [Lire](https://link.springer.com/chapter/10.1007/978-3-032-42936-0_11) |
