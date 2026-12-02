@@ -31,6 +31,7 @@
 | 2026-11-25 | 82/100 | [DIAT: Data Integrity Attestation for Resilient Collaboration of Autonomous Systems](https://www.ndss-symposium.org/ndss-paper/diat-data-integrity-attestation-for-resilient-collaboration-of-autonomous-systems/) | NDSS 2019 | [Fiche](../historical/2019/02.md) |
 | 2026-12-01 | 82/100 | [STALEUS: Breaking AMD SEV-SNP via Memory Incoherence](https://www.usenix.org/conference/usenixsecurity26/presentation/schlueter-2) | 35th USENIX Security Symposium | [Fiche](../historical/2026/08.md) |
 | 2026-11-27 | 80/100 | [A Hardware-Software Co-design for Efficient Intra-Enclave Isolation](https://www.usenix.org/conference/usenixsecurity22/presentation/gu-jinyu) | USENIX Security 2022 | [Fiche](../historical/2022/08.md) |
+| 2026-12-02 | 78/100 | [Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/gruss) | 26th USENIX Security Symposium (USENIX Security 17) | [Fiche](../historical/2017/08.md) |
 | 2026-11-28 | 78/100 | [T-SGX: Eradicating Controlled-Channel Attacks Against Enclave Programs](https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/t-sgx-eradicating-controlled-channel-attacks-against-enclave-programs/) | NDSS 2017 | [Fiche](../historical/2017/02.md) |
 | 2026-11-28 | 76/100 | [NVLeak: Off-Chip Side-Channel Attacks via Non-Volatile Memory Systems](https://www.usenix.org/conference/usenixsecurity23/presentation/wang-zixuan) | USENIX Security 2023 | [Fiche](../historical/2023/08.md) |
 
@@ -40,6 +41,7 @@
 | --- | ---: | --- | --- | --- |
 | 2026-12-01 | 71/100 | [PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks](https://www.usenix.org/conference/usenixsecurity26/presentation/daneshmand) | 35th USENIX Security Symposium | [Fiche](../historical/2026/08.md) |
 | 2026-11-28 | 70/100 | [SGX-Shield: Enabling Address Space Layout Randomization for SGX Programs](https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/sgx-shield-enabling-address-space-layout-randomization-sgx-programs/) | NDSS 2017 | [Fiche](../historical/2017/02.md) |
+| 2026-12-02 | 70/100 | [Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption](https://www.usenix.org/conference/usenixsecurity25/presentation/peng-wei) | 34th USENIX Security Symposium (USENIX Security 25) | [Fiche](../historical/2025/08.md) |
 
 ## Principes de mise à jour
 
