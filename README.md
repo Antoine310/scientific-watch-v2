@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-02 | [ERASMUS: Efficient remote attestation via self-measurement for unattended settings *(date indicative)*](historical/2018/03.md) | Bibliographie historique |
 | 2026-12-02 | [Challenges Towards Protecting VNF With SGX](historical/2018/03.md) | Bibliographie historique |
 | 2026-12-02 | [Hardware-Based Trusted Computing Architectures for Isolation and Attestation](historical/2018/03.md) | Bibliographie historique |
 | 2026-12-02 | [The Secure Machine: Efficient Secure Execution On Untrusted Platforms](historical/2018/03.md) | Bibliographie historique |
 | 2026-12-02 | [Migrating SGX Enclaves with Persistent State](historical/2018/03.md) | Bibliographie historique |
-| 2026-12-02 | [Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption *(date indicative)*](historical/2025/08.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
