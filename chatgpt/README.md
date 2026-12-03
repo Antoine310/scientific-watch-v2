@@ -39,9 +39,11 @@
 
 | Ajout | Score | Publication | Conférence / Revue | Fiche scientifique |
 | --- | ---: | --- | --- | --- |
+| 2026-12-03 | 73/100 | [STEALTHMEM: System-Level Protection Against Cache-Based Side Channel Attacks in the Cloud](https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/kim) | 21st USENIX Security Symposium | [Fiche](../historical/2012/08.md) |
 | 2026-12-01 | 71/100 | [PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks](https://www.usenix.org/conference/usenixsecurity26/presentation/daneshmand) | 35th USENIX Security Symposium | [Fiche](../historical/2026/08.md) |
 | 2026-11-28 | 70/100 | [SGX-Shield: Enabling Address Space Layout Randomization for SGX Programs](https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/sgx-shield-enabling-address-space-layout-randomization-sgx-programs/) | NDSS 2017 | [Fiche](../historical/2017/02.md) |
 | 2026-12-02 | 70/100 | [Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption](https://www.usenix.org/conference/usenixsecurity25/presentation/peng-wei) | 34th USENIX Security Symposium (USENIX Security 25) | [Fiche](../historical/2025/08.md) |
+| 2026-12-03 | 68/100 | [Scheduler-based Defenses against Cross-VM Side-channels](https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/varadarajan) | 23rd USENIX Security Symposium | [Fiche](../historical/2014/08.md) |
 
 ## Principes de mise à jour
 
