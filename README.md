@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-03 | [The Heisenberg Defense: Proactively Defending SGX Enclaves against Page-Table-Based Side-Channel Attacks](historical/2017/12.md) | Bibliographie historique |
+| 2026-12-03 | [EmLog: Tamper-Resistant System Logging for Constrained Devices with TEEs](historical/2017/12.md) | Bibliographie historique |
+| 2026-12-03 | [Intel SGX Enabled Key Manager Service with OpenStack Barbican](historical/2017/12.md) | Bibliographie historique |
 | 2026-12-03 | [Scheduler-based Defenses against Cross-VM Side-channels *(date indicative)*](historical/2014/08.md) | Bibliographie historique |
 | 2026-12-03 | [STEALTHMEM: System-Level Protection Against Cache-Based Side Channel Attacks in the Cloud *(date indicative)*](historical/2012/08.md) | Bibliographie historique |
-| 2026-12-03 | [EvoIsolator: Evolving Program Slices for Hardware Isolation Based Security](historical/2018/08.md) | Bibliographie historique |
-| 2026-12-03 | [Side-Channel Attacks in the Internet of Things *(date indicative)*](historical/2018/01.md) | Bibliographie historique |
-| 2026-12-03 | [Secure Bootstrapping Using the Trusted Platform Module *(date indicative)*](historical/2018/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
