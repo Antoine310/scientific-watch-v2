@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-03 | [Secret keys protection method for microcontrollers, based on special hardware blocks using](historical/2018/02.md) | Bibliographie historique |
 | 2026-12-02 | [MeltdownPrime and SpectrePrime: Automatically-Synthesized Attacks Exploiting Invalidation-Based Coherence Protocols](historical/2018/02.md) | Bibliographie historique |
 | 2026-12-02 | [Sponge-Based Control-Flow Protection for IoT Devices](historical/2018/02.md) | Bibliographie historique |
 | 2026-12-02 | [Efficient flush-reload cache attack on scalar multiplication based signature algorithm *(date indicative)*](historical/2018/03.md) | Bibliographie historique |
 | 2026-12-02 | [ERASMUS: Efficient remote attestation via self-measurement for unattended settings *(date indicative)*](historical/2018/03.md) | Bibliographie historique |
-| 2026-12-02 | [Challenges Towards Protecting VNF With SGX](historical/2018/03.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
