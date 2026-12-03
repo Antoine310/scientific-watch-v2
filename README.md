@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-03 | [MemJam: A False Dependency Attack against Constant-Time Crypto Implementations](historical/2017/11.md) | Bibliographie historique |
+| 2026-12-03 | [Automated Detection, Exploitation, and Elimination of Double-Fetch Bugs using Modern CPU Features](historical/2017/11.md) | Bibliographie historique |
+| 2026-12-03 | [Strongly Secure and Efficient Data Shuffle On Hardware Enclaves](historical/2017/11.md) | Bibliographie historique |
 | 2026-12-03 | [Time and Sequence Integrated Runtime Anomaly Detection for Embedded Systems](historical/2017/12.md) | Bibliographie historique |
 | 2026-12-03 | [BMCArmor: A Hardware Protection Scheme for Bare-Metal Clouds *(date indicative)*](historical/2017/12.md) | Bibliographie historique |
-| 2026-12-03 | [Secure and Efficient Software-based Attestation for Industrial Control Devices with ARM Processors](historical/2017/12.md) | Bibliographie historique |
-| 2026-12-03 | [The Heisenberg Defense: Proactively Defending SGX Enclaves against Page-Table-Based Side-Channel Attacks](historical/2017/12.md) | Bibliographie historique |
-| 2026-12-03 | [EmLog: Tamper-Resistant System Logging for Constrained Devices with TEEs](historical/2017/12.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
