@@ -37,7 +37,7 @@
 <!-- SCIENTIFIC-WATCH-REPORTS:END -->
 
 <!-- SCIENTIFIC-WATCH-HISTORY:START -->
-## Bibliographie historique (depuis janvier 2016)
+## Bibliographie historique (depuis janvier 2012)
 
 Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas exhaustif.
 
@@ -165,4 +165,6 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 - [2016-04 — 1 publication(s)](historical/2016/04.md)
 - [2016-03 — 1 publication(s)](historical/2016/03.md)
 - [2016-01 — 1 publication(s)](historical/2016/01.md)
+- [2014-08 — 0 publication(s)](historical/2014/08.md)
+- [2012-08 — 0 publication(s)](historical/2012/08.md)
 <!-- SCIENTIFIC-WATCH-HISTORY:END -->
