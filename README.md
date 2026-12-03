@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-03 | [EvoIsolator: Evolving Program Slices for Hardware Isolation Based Security](historical/2018/08.md) | Bibliographie historique |
+| 2026-12-03 | [Side-Channel Attacks in the Internet of Things *(date indicative)*](historical/2018/01.md) | Bibliographie historique |
 | 2026-12-03 | [Secure Bootstrapping Using the Trusted Platform Module *(date indicative)*](historical/2018/01.md) | Bibliographie historique |
 | 2026-12-03 | [Enabling Security-Enhanced Attestation With Intel SGX for Remote Terminal and IoT *(date indicative)*](historical/2018/01.md) | Bibliographie historique |
 | 2026-12-03 | [System-on-Chip Platform Security Assurance: Architecture and Validation *(date indicative)*](historical/2018/01.md) | Bibliographie historique |
-| 2026-12-03 | [Meltdown](historical/2018/01.md) | Bibliographie historique |
-| 2026-12-03 | [ERIM: Secure, Efficient In-process Isolation with Memory Protection Keys (MPK)](historical/2018/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
