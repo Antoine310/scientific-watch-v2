@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-04 | [Downgrade Attack on TrustZone](historical/2017/07.md) | Bibliographie historique |
+| 2026-12-04 | [Stacco: Differentially Analyzing Side-Channel Traces for Detecting SSL/TLS Vulnerabilities in Secure Enclaves](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Hardware-Secured Configuration and Two-Layer Attestation Architecture for Smart Sensors *(date indicative)*](historical/2017/08.md) | Bibliographie historique |
 | 2026-12-04 | [IC-level hardware security and safety for smart society *(date indicative)*](historical/2017/08.md) | Bibliographie historique |
 | 2026-12-04 | [Establishing Mutually Trusted Channels for Remote Sensing Devices with Trusted Execution Environments](historical/2017/08.md) | Bibliographie historique |
-| 2026-12-04 | [Did we learn from LLC Side Channel Attacks? A Cache Leakage Detection Tool for Crypto Libraries](historical/2017/09.md) | Bibliographie historique |
-| 2026-12-04 | [DR.SGX: Hardening SGX Enclaves against Cache Attacks with Data Location Randomization](historical/2017/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
