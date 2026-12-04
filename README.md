@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-04 | [Towards the application of flask security architecture to SoC design](historical/2017/10.md) | Bibliographie historique |
+| 2026-12-04 | [Emerging (un-)reliability based security threats and mitigations for embedded systems](historical/2017/10.md) | Bibliographie historique |
 | 2026-12-04 | [Another Flip in the Wall of Rowhammer Defenses](historical/2017/10.md) | Bibliographie historique |
 | 2026-12-04 | [Janus: An Uncertain Cache Architecture to Cope with Side Channel Attacks](historical/2017/10.md) | Bibliographie historique |
 | 2026-12-04 | [Leaking Uninitialized Secure Enclave Memory via Structure Padding (Extended Abstract)](historical/2017/10.md) | Bibliographie historique |
-| 2026-12-04 | [Computation on Encrypted Data using Data Flow Authentication](historical/2017/10.md) | Bibliographie historique |
-| 2026-12-03 | [A Survey of Side-Channel Attacks on Caches and Countermeasures](historical/2017/11.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
