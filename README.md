@@ -11,19 +11,17 @@
 
 ### Google Scholar et veille scientifique
 
-| Ajout | Publication | Source |
-| --- | --- | --- |
-| 2026-12-02 | [Implementation of the physical memory protection unit and cryptographic acceleration for trusted execution environments in a high-performance out-of-order RISC-V …](scholar/README.md) | Google Scholar |
+Aucune nouvelle publication identifiable cette semaine.
 
 ### Bibliographie historique
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-04 | [Secure Processors Part II: Intel SGX Security Analysis and MIT Sanctum Architecture](historical/2017/07.md) | Bibliographie historique |
+| 2026-12-04 | [Exploiting Hardware Vulnerabilities to Attack Embedded System Devices: a Survey of Potent Microarchitectural Attacks](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Downgrade Attack on TrustZone](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Stacco: Differentially Analyzing Side-Channel Traces for Detecting SSL/TLS Vulnerabilities in Secure Enclaves](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Hardware-Secured Configuration and Two-Layer Attestation Architecture for Smart Sensors *(date indicative)*](historical/2017/08.md) | Bibliographie historique |
-| 2026-12-04 | [IC-level hardware security and safety for smart society *(date indicative)*](historical/2017/08.md) | Bibliographie historique |
-| 2026-12-04 | [Establishing Mutually Trusted Channels for Remote Sensing Devices with Trusted Execution Environments](historical/2017/08.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
