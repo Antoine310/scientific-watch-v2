@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-04 | [Memclave: Secure In-Memory Enclave for Untrusted Hosts *(date indicative)*](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-04 | [Limitations and Opportunities of Modern Hardware Isolation Mechanisms *(date indicative)*](historical/2024/07.md) | Bibliographie historique |
 | 2026-12-04 | [Towards the application of flask security architecture to SoC design](historical/2017/10.md) | Bibliographie historique |
 | 2026-12-04 | [Emerging (un-)reliability based security threats and mitigations for embedded systems](historical/2017/10.md) | Bibliographie historique |
 | 2026-12-04 | [Another Flip in the Wall of Rowhammer Defenses](historical/2017/10.md) | Bibliographie historique |
-| 2026-12-04 | [Janus: An Uncertain Cache Architecture to Cope with Side Channel Attacks](historical/2017/10.md) | Bibliographie historique |
-| 2026-12-04 | [Leaking Uninitialized Secure Enclave Memory via Structure Padding (Extended Abstract)](historical/2017/10.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
