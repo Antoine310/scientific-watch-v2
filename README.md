@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-04 | [Another Flip in the Wall of Rowhammer Defenses](historical/2017/10.md) | Bibliographie historique |
+| 2026-12-04 | [Janus: An Uncertain Cache Architecture to Cope with Side Channel Attacks](historical/2017/10.md) | Bibliographie historique |
+| 2026-12-04 | [Leaking Uninitialized Secure Enclave Memory via Structure Padding (Extended Abstract)](historical/2017/10.md) | Bibliographie historique |
+| 2026-12-04 | [Computation on Encrypted Data using Data Flow Authentication](historical/2017/10.md) | Bibliographie historique |
 | 2026-12-03 | [A Survey of Side-Channel Attacks on Caches and Countermeasures](historical/2017/11.md) | Bibliographie historique |
-| 2026-12-03 | [MemJam: A False Dependency Attack against Constant-Time Crypto Implementations](historical/2017/11.md) | Bibliographie historique |
-| 2026-12-03 | [Automated Detection, Exploitation, and Elimination of Double-Fetch Bugs using Modern CPU Features](historical/2017/11.md) | Bibliographie historique |
-| 2026-12-03 | [Strongly Secure and Efficient Data Shuffle On Hardware Enclaves](historical/2017/11.md) | Bibliographie historique |
-| 2026-12-03 | [Time and Sequence Integrated Runtime Anomaly Detection for Embedded Systems](historical/2017/12.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
