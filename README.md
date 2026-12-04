@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-04 | [Memclave: Secure In-Memory Enclave for Untrusted Hosts *(date indicative)*](historical/2026/08.md) | Bibliographie historique |
-| 2026-12-04 | [Limitations and Opportunities of Modern Hardware Isolation Mechanisms *(date indicative)*](historical/2024/07.md) | Bibliographie historique |
-| 2026-12-04 | [Towards the application of flask security architecture to SoC design](historical/2017/10.md) | Bibliographie historique |
-| 2026-12-04 | [Emerging (un-)reliability based security threats and mitigations for embedded systems](historical/2017/10.md) | Bibliographie historique |
-| 2026-12-04 | [Another Flip in the Wall of Rowhammer Defenses](historical/2017/10.md) | Bibliographie historique |
+| 2026-12-04 | [Did we learn from LLC Side Channel Attacks? A Cache Leakage Detection Tool for Crypto Libraries](historical/2017/09.md) | Bibliographie historique |
+| 2026-12-04 | [DR.SGX: Hardening SGX Enclaves against Cache Attacks with Data Location Randomization](historical/2017/09.md) | Bibliographie historique |
+| 2026-12-04 | [Ascertaining Uncertainty for Efficient Exact Cache Analysis](historical/2017/09.md) | Bibliographie historique |
+| 2026-12-04 | [Slick: Secure Middleboxes using Shielded Execution](historical/2017/09.md) | Bibliographie historique |
+| 2026-12-04 | [A Touch of Evil: High-Assurance Cryptographic Hardware from Untrusted Components](historical/2017/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
