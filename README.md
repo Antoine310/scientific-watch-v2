@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-05 | [Secure Processors Part I: Background, Taxonomy for Secure Enclaves and Intel SGX Architecture](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Secure Processors Part II: Intel SGX Security Analysis and MIT Sanctum Architecture](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Exploiting Hardware Vulnerabilities to Attack Embedded System Devices: a Survey of Potent Microarchitectural Attacks](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Downgrade Attack on TrustZone](historical/2017/07.md) | Bibliographie historique |
 | 2026-12-04 | [Stacco: Differentially Analyzing Side-Channel Traces for Detecting SSL/TLS Vulnerabilities in Secure Enclaves](historical/2017/07.md) | Bibliographie historique |
-| 2026-12-04 | [Hardware-Secured Configuration and Two-Layer Attestation Architecture for Smart Sensors *(date indicative)*](historical/2017/08.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
