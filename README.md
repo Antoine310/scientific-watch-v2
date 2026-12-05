@@ -39,6 +39,7 @@ Aucune nouvelle publication identifiable cette semaine.
 
 Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas exhaustif.
 
+- [2026-11 — 1 publication(s)](historical/2026/11.md)
 - [2026-10 — 7 publication(s)](historical/2026/10.md)
 - [2026-09 — 11 publication(s)](historical/2026/09.md)
 - [2026-08 — 27 publication(s)](historical/2026/08.md)
