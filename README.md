@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-05 | [Cache Attacks on Intel SGX](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [HA-VMSI](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [TriCheck](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [Verification of a Practical Hardware Security Architecture Through Static Information Flow Analysis](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [Identifying Security Critical Properties for the Dynamic Verification of a Processor](historical/2017/04.md) | Bibliographie historique |
-| 2026-12-05 | [Securing Memory Encryption and Authentication Against Side-Channel Attacks Using Unprotected Primitives](historical/2017/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
