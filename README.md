@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-05 | [Securing Memory Encryption and Authentication Against Side-Channel Attacks Using Unprotected Primitives](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [Contract-Based Verification of Timing Enforcers](historical/2017/05.md) | Bibliographie historique |
 | 2026-12-05 | [Mitigating Control Flow Attacks in Embedded Systems with Novel Built-in Secure Register Bank](historical/2017/05.md) | Bibliographie historique |
 | 2026-12-05 | [Countermeasure against Side-Channel Attack in Shared Memory of TrustZone](historical/2017/05.md) | Bibliographie historique |
 | 2026-12-05 | [PerfWeb: How to Violate Web Privacy with Hardware Performance Events](historical/2017/05.md) | Bibliographie historique |
-| 2026-12-05 | [HardScope: Thwarting DOP with Hardware-assisted Run-time Scope Enforcement](historical/2017/05.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
