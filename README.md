@@ -152,7 +152,7 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 - [2017-09 — 3 publication(s)](historical/2017/09.md)
 - [2017-08 — 5 publication(s)](historical/2017/08.md)
 - [2017-07 — 5 publication(s)](historical/2017/07.md)
-- [2017-06 — 4 publication(s)](historical/2017/06.md)
+- [2017-06 — 5 publication(s)](historical/2017/06.md)
 - [2017-05 — 1 publication(s)](historical/2017/05.md)
 - [2017-04 — 1 publication(s)](historical/2017/04.md)
 - [2017-02 — 2 publication(s)](historical/2017/02.md)
