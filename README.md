@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-05 | [Countermeasure against Side-Channel Attack in Shared Memory of TrustZone](historical/2017/05.md) | Bibliographie historique |
+| 2026-12-05 | [PerfWeb: How to Violate Web Privacy with Hardware Performance Events](historical/2017/05.md) | Bibliographie historique |
 | 2026-12-05 | [HardScope: Thwarting DOP with Hardware-assisted Run-time Scope Enforcement](historical/2017/05.md) | Bibliographie historique |
 | 2026-12-05 | [Leaky Cauldron on the Dark Land: Understanding Memory Side-Channel Hazards in SGX](historical/2017/05.md) | Bibliographie historique |
 | 2026-12-05 | [Leveraging Intel SGX to Create a Nondisclosure Cryptographic library](historical/2017/05.md) | Bibliographie historique |
-| 2026-12-05 | [Proceedings of the Hardware and Architectural Support for Security and Privacy](historical/2017/06.md) | Bibliographie historique |
-| 2026-12-05 | [TrustShadow: Secure Execution of Unmodified Applications with ARM TrustZone](historical/2017/06.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
