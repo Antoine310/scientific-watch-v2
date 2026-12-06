@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-06 | [Malware Guard Extension: Using SGX to Conceal Cache Attacks](historical/2017/02.md) | Bibliographie historique |
+| 2026-12-06 | [Software Grand Exposure: SGX Cache Attacks Are Practical](historical/2017/02.md) | Bibliographie historique |
+| 2026-12-06 | [TruSDN: Bootstrapping Trust in Cloud Network Infrastructure](historical/2017/02.md) | Bibliographie historique |
 | 2026-12-06 | [Ozone: Efficient Execution with Zero Timing Leakage for Modern Microarchitectures](historical/2017/03.md) | Bibliographie historique |
 | 2026-12-06 | [AutoLock: Why Cache Attacks on ARM Are Harder Than You Think](historical/2017/03.md) | Bibliographie historique |
-| 2026-12-06 | [CacheZoom: How SGX Amplifies The Power of Cache Attacks](historical/2017/03.md) | Bibliographie historique |
-| 2026-12-06 | [HYDRA: HYbrid Design for Remote Attestation (Using a Formally Verified Microkernel)](historical/2017/03.md) | Bibliographie historique |
-| 2026-12-05 | [Cache Attacks on Intel SGX](historical/2017/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
