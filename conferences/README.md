@@ -4,7 +4,7 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 > **Attention :** dates provenant de calendriers communautaires. Vérifier impérativement les échéances sur le site officiel avant toute soumission. Les rangs CORE affichés sont **indicatifs** et ne constituent pas une vérification du classement ICORE 2026.
 
-**Actualisé le :** 29/11/2026 · **Fuseau horaire des échéances :** Europe/Paris (conversion lorsque le flux fournit un fuseau).
+**Actualisé le :** 06/12/2026 · **Fuseau horaire des échéances :** Europe/Paris (conversion lorsque le flux fournit un fuseau).
 
 [Consulter le classement officiel ICORE](https://portal.core.edu.au/conf-ranks/?by=all) · [Research Conference Deadlines](https://conference-deadlines.github.io/) · [Security Deadlines](https://sec-deadlines.github.io/)
 
@@ -12,8 +12,8 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 | Conférence | Échéance | Type | Site officiel |
 |---|---|---|---|
-| EuroS&P 2027 | 03/12/2026 | Article | [Site](https://eurosp2027.ieee-security.org/) |
 | ISCA 2027 | 14/12/2026 | Article | [Site](https://iscaconf.org/isca2027/) |
+| ACM CCS 2027 | 16/01/2027 | Article | [Site](https://www.sigsac.org/ccs/CCS2027/) |
 | CHES 2027 | 16/01/2027 | Article | [Site](https://ches.iacr.org/2027/) |
 | USENIX Security 2027 | 27/01/2027 | Article | [Site](https://www.usenix.org/conference/usenixsecurity27) |
 
@@ -22,8 +22,6 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 | Conférence | Rang CORE¹ | Soumission article | Dates de la conférence | Lieu | Site |
 |---|---|---|---|---|---|
 | CHES 2027 | A | 16/01/2027, 16/04/2027 | September 6 - 9, 2027 | Cancún, Mexico | [Officiel](https://ches.iacr.org/2027/) |
-| AsianHOST 2026 | Non renseigné | 14/07/2026 | December 11-13 | Kharagpur, India | [Officiel](https://www.asianhost.org/2026/) |
-| HOST 2027 | Non renseigné | 24/07/2026, 09/11/2026 | May 3-6 | Washington DC, USA | [Officiel](https://host.conferences.computer.org/2027/) |
 
 ## Architecture et microarchitecture
 
@@ -39,9 +37,9 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 | Conférence | Rang CORE¹ | Soumission article | Dates de la conférence | Lieu | Site |
 |---|---|---|---|---|---|
-| ACM CCS 2026 | A* | 15/01/2026, 30/04/2026 | November 15-19 | The Hague, The Netherlands | [Officiel](https://www.sigsac.org/ccs/CCS2026) |
 | ACSAC 2026 | A | 27/05/2026 | December 7-11, 2026 | Los Angeles, California, USA | [Officiel](https://www.acsac.org/2026/) |
 | EuroS&P 2027 | A | 03/12/2026 | July 5 - 9, 2027 | Madrid, Spain | [Officiel](https://eurosp2027.ieee-security.org/) |
+| ACM CCS 2027 | Non renseigné | 16/01/2027, 20/04/2027 | October 11-15, 2027 | Atlanta, USA | [Officiel](https://www.sigsac.org/ccs/CCS2027/) |
 | IEEE S&P 2027 | Non renseigné | 18/11/2026 | May 17-19, 2027 | MONTREAL, CANADA | [Officiel](https://sp2027.ieee-security.org/index.html) |
 | NDSS 2027 | Non renseigné | 20/08/2026 | March 22 - March 26, 2027 | Seoul, Republic of Korea | [Officiel](https://www.ndss-symposium.org/ndss2027/) |
 | USENIX Security 2027 | Non renseigné | 27/01/2027 | August 11-13, 2027 | Denver, CO, USA | [Officiel](https://www.usenix.org/conference/usenixsecurity27) |
