@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-06 | [PISTIS: Trusted Computing Architecture for Low-end Embedded Systems *(date indicative)*](historical/2022/08.md) | Bibliographie historique |
+| 2026-12-06 | [DICE*: A Formally Verified Implementation of DICE Measured Boot](historical/2021/08.md) | Bibliographie historique |
+| 2026-12-06 | [Sancus: Low-cost Trustworthy Extensible Networked Devices with a Zero-software Trusted Computing Base](historical/2013/08.md) | Bibliographie historique |
 | 2026-12-06 | [Malware Guard Extension: Using SGX to Conceal Cache Attacks](historical/2017/02.md) | Bibliographie historique |
 | 2026-12-06 | [Software Grand Exposure: SGX Cache Attacks Are Practical](historical/2017/02.md) | Bibliographie historique |
-| 2026-12-06 | [TruSDN: Bootstrapping Trust in Cloud Network Infrastructure](historical/2017/02.md) | Bibliographie historique |
-| 2026-12-06 | [Ozone: Efficient Execution with Zero Timing Leakage for Modern Microarchitectures](historical/2017/03.md) | Bibliographie historique |
-| 2026-12-06 | [AutoLock: Why Cache Attacks on ARM Are Harder Than You Think](historical/2017/03.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
