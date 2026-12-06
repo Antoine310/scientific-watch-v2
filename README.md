@@ -20,11 +20,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-06 | [A Principled Approach to Secure Multi-core Processor Design with ReWire](historical/2017/01.md) | Bibliographie historique |
 | 2026-12-06 | [Security Analysis of Cache Replacement Policies](historical/2017/01.md) | Bibliographie historique |
 | 2026-12-06 | [SGXIO: Generic Trusted I/O Path for Intel SGX](historical/2017/01.md) | Bibliographie historique |
 | 2026-12-06 | [PISTIS: Trusted Computing Architecture for Low-end Embedded Systems *(date indicative)*](historical/2022/08.md) | Bibliographie historique |
 | 2026-12-06 | [DICE*: A Formally Verified Implementation of DICE Measured Boot](historical/2021/08.md) | Bibliographie historique |
-| 2026-12-06 | [Sancus: Low-cost Trustworthy Extensible Networked Devices with a Zero-software Trusted Computing Base](historical/2013/08.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
