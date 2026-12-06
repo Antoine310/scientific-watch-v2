@@ -17,11 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-06 | [CacheZoom: How SGX Amplifies The Power of Cache Attacks](historical/2017/03.md) | Bibliographie historique |
+| 2026-12-06 | [HYDRA: HYbrid Design for Remote Attestation (Using a Formally Verified Microkernel)](historical/2017/03.md) | Bibliographie historique |
 | 2026-12-05 | [Cache Attacks on Intel SGX](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [HA-VMSI](historical/2017/04.md) | Bibliographie historique |
 | 2026-12-05 | [TriCheck](historical/2017/04.md) | Bibliographie historique |
-| 2026-12-05 | [Verification of a Practical Hardware Security Architecture Through Static Information Flow Analysis](historical/2017/04.md) | Bibliographie historique |
-| 2026-12-05 | [Identifying Security Critical Properties for the Dynamic Verification of a Processor](historical/2017/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
