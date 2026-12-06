@@ -11,7 +11,10 @@
 
 ### Google Scholar et veille scientifique
 
-Aucune nouvelle publication identifiable cette semaine.
+| Ajout | Publication | Source |
+| --- | --- | --- |
+| 2026-12-06 | [WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads](reports/2026/week-49.md) | Rapport hebdomadaire |
+| 2026-12-06 | [SoK: Hardware-Rooted Trust for On-Device Robot Foundation Models, from Secure Boot to Attested Action](reports/2026/week-49.md) | Rapport hebdomadaire |
 
 ### Bibliographie historique
 
