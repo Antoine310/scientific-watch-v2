@@ -102,7 +102,7 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 - [2021-11 — 12 publication(s)](historical/2021/11.md)
 - [2021-10 — 11 publication(s)](historical/2021/10.md)
 - [2021-09 — 8 publication(s)](historical/2021/09.md)
-- [2021-08 — 10 publication(s)](historical/2021/08.md)
+- [2021-08 — 11 publication(s)](historical/2021/08.md)
 - [2021-07 — 11 publication(s)](historical/2021/07.md)
 - [2021-06 — 8 publication(s)](historical/2021/06.md)
 - [2021-05 — 12 publication(s)](historical/2021/05.md)
@@ -167,5 +167,6 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 - [2016-03 — 1 publication(s)](historical/2016/03.md)
 - [2016-01 — 1 publication(s)](historical/2016/01.md)
 - [2014-08 — 0 publication(s)](historical/2014/08.md)
+- [2013-08 — 1 publication(s)](historical/2013/08.md)
 - [2012-08 — 0 publication(s)](historical/2012/08.md)
 <!-- SCIENTIFIC-WATCH-HISTORY:END -->
