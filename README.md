@@ -21,11 +21,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-07 | [MAC Precomputation with Applications to Secure Memory](historical/2016/09.md) | Bibliographie historique |
 | 2026-12-07 | [The Design and Implementation of Embedded Security CPU Based on Multi‐strategy *(date indicative)*](historical/2016/09.md) | Bibliographie historique |
 | 2026-12-07 | [RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence](historical/2026/05.md) | Bibliographie historique |
 | 2026-12-07 | [RISC‐V Microarchitectural Attacks: No Timer, No Problem?](historical/2026/01.md) | Bibliographie historique |
 | 2026-12-07 | [A Fine-Grained Control Flow Integrity Approach Against Runtime Memory Attacks for Embedded Systems *(date indicative)*](historical/2016/11.md) | Bibliographie historique |
-| 2026-12-07 | [Quantifying the Information Leak in Cache Attacks through Symbolic Execution](historical/2016/11.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
