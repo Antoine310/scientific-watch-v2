@@ -20,11 +20,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-07 | [Quantifying the Information Leak in Cache Attacks through Symbolic Execution](historical/2016/11.md) | Bibliographie historique |
+| 2026-12-07 | [Reducing the Memory Bandwidth Overheads of Hardware Security Support for Multi-Core Processors](historical/2016/11.md) | Bibliographie historique |
 | 2026-12-06 | [Avoiding Leakage and Synchronization Attacks through Enclave-Side Preemption Control](historical/2016/12.md) | Bibliographie historique |
 | 2026-12-06 | [Your Processor Leaks Information - and There's Nothing You Can Do About It](historical/2016/12.md) | Bibliographie historique |
 | 2026-12-06 | [An Abstraction Model and a Comparative Analysis of Intel and ARM Hardware Isolation Mechanisms *(date indicative)*](historical/2017/01.md) | Bibliographie historique |
-| 2026-12-06 | [Building a Secure Scheme for a Trusted Hardware Sharing Environment *(date indicative)*](historical/2017/01.md) | Bibliographie historique |
-| 2026-12-06 | [A Principled Approach to Secure Multi-core Processor Design with ReWire](historical/2017/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
