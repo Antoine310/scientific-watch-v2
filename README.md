@@ -13,6 +13,7 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-07 | [DireLeak: Cross-socket Cache Timing Channels Exploiting Memory Directory](scholar/README.md) | Google Scholar |
 | 2026-12-06 | [WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads](reports/2026/week-49.md) | Rapport hebdomadaire |
 | 2026-12-06 | [SoK: Hardware-Rooted Trust for On-Device Robot Foundation Models, from Secure Boot to Attested Action](reports/2026/week-49.md) | Rapport hebdomadaire |
 
@@ -20,11 +21,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-07 | [The Design and Implementation of Embedded Security CPU Based on Multi‐strategy *(date indicative)*](historical/2016/09.md) | Bibliographie historique |
+| 2026-12-07 | [RISCy Cache Coherence: Timer-Free Architectural Cache Attacks via Instruction/Data Cache Incoherence](historical/2026/05.md) | Bibliographie historique |
+| 2026-12-07 | [RISC‐V Microarchitectural Attacks: No Timer, No Problem?](historical/2026/01.md) | Bibliographie historique |
 | 2026-12-07 | [A Fine-Grained Control Flow Integrity Approach Against Runtime Memory Attacks for Embedded Systems *(date indicative)*](historical/2016/11.md) | Bibliographie historique |
 | 2026-12-07 | [Quantifying the Information Leak in Cache Attacks through Symbolic Execution](historical/2016/11.md) | Bibliographie historique |
-| 2026-12-07 | [Reducing the Memory Bandwidth Overheads of Hardware Security Support for Multi-Core Processors](historical/2016/11.md) | Bibliographie historique |
-| 2026-12-06 | [Avoiding Leakage and Synchronization Attacks through Enclave-Side Preemption Control](historical/2016/12.md) | Bibliographie historique |
-| 2026-12-06 | [Your Processor Leaks Information - and There's Nothing You Can Do About It](historical/2016/12.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
