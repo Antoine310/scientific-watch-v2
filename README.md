@@ -21,11 +21,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-08 | [A Logic Resistive Memory Chip for Embedded Key Storage With Physical Security *(date indicative)*](historical/2016/04.md) | Bibliographie historique |
 | 2026-12-08 | [Physical unclonable functions-based linear encryption against code reuse attacks](historical/2016/06.md) | Bibliographie historique |
 | 2026-12-08 | [A high-resolution side-channel attack on last-level cache](historical/2016/06.md) | Bibliographie historique |
 | 2026-12-08 | [Intel® Software Guard Extensions (Intel® SGX) Support for Dynamic Memory Management Inside an Enclave](historical/2016/06.md) | Bibliographie historique |
 | 2026-12-08 | [TPM-based remote attestation for Wireless Sensor Networks *(date indicative)*](historical/2016/06.md) | Bibliographie historique |
-| 2026-12-08 | [Hardware support for protective and collaborative cache sharing](historical/2016/06.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
