@@ -21,11 +21,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-08 | [Intel® Software Guard Extensions (Intel® SGX) Support for Dynamic Memory Management Inside an Enclave](historical/2016/06.md) | Bibliographie historique |
+| 2026-12-08 | [TPM-based remote attestation for Wireless Sensor Networks *(date indicative)*](historical/2016/06.md) | Bibliographie historique |
 | 2026-12-08 | [Hardware support for protective and collaborative cache sharing](historical/2016/06.md) | Bibliographie historique |
 | 2026-12-08 | [Cross-VM Cache Attacks on AES](historical/2016/07.md) | Bibliographie historique |
 | 2026-12-07 | [A Platform Solution for Secure Supply-Chain and Chip Life-Cycle Management](historical/2016/08.md) | Bibliographie historique |
-| 2026-12-07 | [Detecting Hardware Covert Timing Channels](historical/2016/09.md) | Bibliographie historique |
-| 2026-12-07 | [Extended-HyperWall: Hardware support for rollback secure virtualization *(date indicative)*](historical/2016/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
