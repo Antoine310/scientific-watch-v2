@@ -14,18 +14,16 @@
 | Ajout | Publication | Source |
 | --- | --- | --- |
 | 2026-12-07 | [DireLeak: Cross-socket Cache Timing Channels Exploiting Memory Directory](scholar/README.md) | Google Scholar |
-| 2026-12-06 | [WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads](reports/2026/week-49.md) | Rapport hebdomadaire |
-| 2026-12-06 | [SoK: Hardware-Rooted Trust for On-Device Robot Foundation Models, from Secure Boot to Attested Action](reports/2026/week-49.md) | Rapport hebdomadaire |
 
 ### Bibliographie historique
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-09 | [FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting](historical/2024/12.md) | Bibliographie historique |
 | 2026-12-09 | [Foundations of Hardware-Based Attested Computation and Application to SGX](historical/2016/03.md) | Bibliographie historique |
 | 2026-12-09 | [COATCheck](historical/2016/03.md) | Bibliographie historique |
 | 2026-12-09 | [A software approach to defeating side channels in last-level caches](historical/2016/03.md) | Bibliographie historique |
 | 2026-12-09 | [Side Channel Attacks on STTRAM and Low-Overhead Countermeasures](historical/2016/03.md) | Bibliographie historique |
-| 2026-12-09 | [Low-Power Code Memory Integrity Verification Using Background Cyclic Redundancy Check Calculator Based on Binary Code Inversion Method](historical/2016/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
