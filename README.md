@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-09 | [SMA: A System-Level Mutual Authentication for Protecting Electronic Hardware and Firmware *(date indicative)*](historical/2016/01.md) | Bibliographie historique |
 | 2026-12-09 | [FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting](historical/2024/12.md) | Bibliographie historique |
 | 2026-12-09 | [Foundations of Hardware-Based Attested Computation and Application to SGX](historical/2016/03.md) | Bibliographie historique |
 | 2026-12-09 | [COATCheck](historical/2016/03.md) | Bibliographie historique |
 | 2026-12-09 | [A software approach to defeating side channels in last-level caches](historical/2016/03.md) | Bibliographie historique |
-| 2026-12-09 | [Side Channel Attacks on STTRAM and Low-Overhead Countermeasures](historical/2016/03.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
