@@ -40,6 +40,7 @@
 | 2026-12-06 | 78/100 | [Sancus: Low-cost Trustworthy Extensible Networked Devices with a Zero-software Trusted Computing Base](https://www.usenix.org/conference/usenixsecurity13/technical-sessions/presentation/noorman) | 22nd USENIX Security Symposium | [Fiche](../historical/2013/08.md) |
 | 2026-12-02 | 78/100 | [Strong and Efficient Cache Side-Channel Protection using Hardware Transactional Memory](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/gruss) | 26th USENIX Security Symposium (USENIX Security 17) | [Fiche](../historical/2017/08.md) |
 | 2026-11-28 | 78/100 | [T-SGX: Eradicating Controlled-Channel Attacks Against Enclave Programs](https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/t-sgx-eradicating-controlled-channel-attacks-against-enclave-programs/) | NDSS 2017 | [Fiche](../historical/2017/02.md) |
+| 2026-12-14 | 76/100 | [A Symmetry-Oriented Review of Hardware Side-Channel Defenses for Open-Source RISC-V Processors](https://doi.org/10.32604/cmc.2026.089833) | Computers, Materials & Continua | [Fiche](../historical/2026/12.md) |
 | 2026-11-28 | 76/100 | [NVLeak: Off-Chip Side-Channel Attacks via Non-Volatile Memory Systems](https://www.usenix.org/conference/usenixsecurity23/presentation/wang-zixuan) | USENIX Security 2023 | [Fiche](../historical/2023/08.md) |
 
 ## Articles secondaires (60–74/100)
