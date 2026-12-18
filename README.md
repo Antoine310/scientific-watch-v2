@@ -11,19 +11,16 @@
 
 ### Google Scholar et veille scientifique
 
-| Ajout | Publication | Source |
-| --- | --- | --- |
-| 2026-12-07 | [DireLeak: Cross-socket Cache Timing Channels Exploiting Memory Directory](scholar/README.md) | Google Scholar |
+Aucune nouvelle publication identifiable cette semaine.
 
 ### Bibliographie historique
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-18 | [Slice & Dice: Privacy-Preserving Layered Attestation via Active Memory Introspection](historical/2026/07.md) | Bibliographie historique |
+| 2026-12-18 | [RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security *(date indicative)*](historical/2026/05.md) | Bibliographie historique |
 | 2026-12-14 | [A Symmetry-Oriented Review of Hardware Side-Channel Defenses for Open-Source RISC-V Processors](historical/2026/12.md) | Bibliographie historique |
 | 2026-12-12 | [Randomized Caches in Hardware: Challenges and Trade-offs](historical/2026/10.md) | Bibliographie historique |
-| 2026-12-09 | [SMA: A System-Level Mutual Authentication for Protecting Electronic Hardware and Firmware *(date indicative)*](historical/2016/01.md) | Bibliographie historique |
-| 2026-12-09 | [FortBoot: Fortifying Rooted-in-Device-Specific Security Through Secure Booting](historical/2024/12.md) | Bibliographie historique |
-| 2026-12-09 | [Foundations of Hardware-Based Attested Computation and Application to SGX](historical/2016/03.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
