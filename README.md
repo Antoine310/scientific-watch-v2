@@ -17,10 +17,11 @@ Aucune nouvelle publication identifiable cette semaine.
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-19 | [Formal Verification of the Heatseeker Technique for Detection of Code-Reuse Attacks](historical/2026/10.md) | Bibliographie historique |
+| 2026-12-19 | [Enabling Integrity Measurement for Secure Applications in the Enarx Framework](historical/2025/10.md) | Bibliographie historique |
+| 2026-12-19 | [DICEguard: enhancing DICE security for IoT devices with periodic memory forensics](historical/2024/05.md) | Bibliographie historique |
+| 2026-12-19 | [T-RAID: TEE-based Remote Attestation for IoT Devices](historical/2022/06.md) | Bibliographie historique |
 | 2026-12-18 | [Slice & Dice: Privacy-Preserving Layered Attestation via Active Memory Introspection](historical/2026/07.md) | Bibliographie historique |
-| 2026-12-18 | [RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security *(date indicative)*](historical/2026/05.md) | Bibliographie historique |
-| 2026-12-14 | [A Symmetry-Oriented Review of Hardware Side-Channel Defenses for Open-Source RISC-V Processors](historical/2026/12.md) | Bibliographie historique |
-| 2026-12-12 | [Randomized Caches in Hardware: Challenges and Trade-offs](historical/2026/10.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
