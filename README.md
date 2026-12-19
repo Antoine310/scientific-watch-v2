@@ -42,7 +42,7 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 
 - [2026-12 — 1 publication(s)](historical/2026/12.md)
 - [2026-11 — 1 publication(s)](historical/2026/11.md)
-- [2026-10 — 8 publication(s)](historical/2026/10.md)
+- [2026-10 — 9 publication(s)](historical/2026/10.md)
 - [2026-09 — 11 publication(s)](historical/2026/09.md)
 - [2026-08 — 27 publication(s)](historical/2026/08.md)
 - [2026-07 — 20 publication(s)](historical/2026/07.md)
@@ -71,7 +71,7 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 - [2024-08 — 7 publication(s)](historical/2024/08.md)
 - [2024-07 — 10 publication(s)](historical/2024/07.md)
 - [2024-06 — 14 publication(s)](historical/2024/06.md)
-- [2024-05 — 19 publication(s)](historical/2024/05.md)
+- [2024-05 — 20 publication(s)](historical/2024/05.md)
 - [2024-04 — 6 publication(s)](historical/2024/04.md)
 - [2024-03 — 6 publication(s)](historical/2024/03.md)
 - [2024-02 — 12 publication(s)](historical/2024/02.md)
