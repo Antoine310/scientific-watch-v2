@@ -4,7 +4,7 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 > **Attention :** dates provenant de calendriers communautaires. Vérifier impérativement les échéances sur le site officiel avant toute soumission. Les rangs CORE affichés sont **indicatifs** et ne constituent pas une vérification du classement ICORE 2026.
 
-**Actualisé le :** 13/12/2026 · **Fuseau horaire des échéances :** Europe/Paris (conversion lorsque le flux fournit un fuseau).
+**Actualisé le :** 20/12/2026 · **Fuseau horaire des échéances :** Europe/Paris (conversion lorsque le flux fournit un fuseau).
 
 [Consulter le classement officiel ICORE](https://portal.core.edu.au/conf-ranks/?by=all) · [Research Conference Deadlines](https://conference-deadlines.github.io/) · [Security Deadlines](https://sec-deadlines.github.io/)
 
@@ -12,7 +12,6 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 | Conférence | Échéance | Type | Site officiel |
 |---|---|---|---|
-| ISCA 2027 | 14/12/2026 | Article | [Site](https://iscaconf.org/isca2027/) |
 | ACM CCS 2027 | 16/01/2027 | Article | [Site](https://www.sigsac.org/ccs/CCS2027/) |
 | CHES 2027 | 16/01/2027 | Article | [Site](https://ches.iacr.org/2027/) |
 | USENIX Security 2027 | 27/01/2027 | Article | [Site](https://www.usenix.org/conference/usenixsecurity27) |
