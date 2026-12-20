@@ -13,7 +13,8 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-19 | [Enhancing Boot Time Security in RISC-V Leveraging Keccak Hardware Accelerator](scholar/README.md) | Google Scholar |
+| 2026-12-20 | [Enhancing Boot Time Security in RISC-V Leveraging Keccak Hardware Accelerator](reports/2026/week-51.md) | Rapport hebdomadaire |
+| 2026-12-20 | [Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs](reports/2026/week-51.md) | Rapport hebdomadaire |
 
 ### Bibliographie historique
 
