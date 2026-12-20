@@ -13,6 +13,8 @@
 | 92/100 | Reconfiguring System-Level Protection Through Bounded Delegation in RISC-V MCUs | [Lire](https://arxiv.org/pdf/2611.12622) |
 | 90/100 | A RISC-V Memory Encryption Framework for Confidential Computing | [Lire](https://ieeexplore.ieee.org/abstract/document/11773954/) |
 | 90/100 | Security Analysis Framework of Transient Execution Attacks on Out-of-Order Processors | [Lire](https://ieeexplore.ieee.org/abstract/document/11773920/) |
+| 82/100 | A Systematic Understanding of Hidden PMU Events: the Good, the Bad, and the Ugly | [Lire](https://ieeexplore.ieee.org/abstract/document/11844032/) |
+| 82/100 | NESTOR: A Wise Counsellor for Building the Cloud-Edge Trust Plane | [Lire](https://ieeexplore.ieee.org/iel8/8858/4358699/11849573.pdf) |
 | 75/100 | Robust & Scalable Website Fingerprinting via Minimal DRAM Traffic | [Lire](https://arxiv.org/pdf/2611.09422) |
 
 ## 📖 Articles secondaires (60–74/100)
