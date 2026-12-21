@@ -13,6 +13,8 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-20 | [A Systematic Understanding of Hidden PMU Events: the Good, the Bad, and the Ugly](scholar/README.md) | Google Scholar |
+| 2026-12-20 | [NESTOR: A Wise Counsellor for Building the Cloud-Edge Trust Plane](scholar/README.md) | Google Scholar |
 | 2026-12-20 | [Enhancing Boot Time Security in RISC-V Leveraging Keccak Hardware Accelerator](reports/2026/week-51.md) | Rapport hebdomadaire |
 | 2026-12-20 | [Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs](reports/2026/week-51.md) | Rapport hebdomadaire |
 
@@ -20,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-20 | [R5Detect: Detecting Control-Flow Attacks from Standard RISC-V Enclaves](historical/2024/04.md) | Bibliographie historique |
-| 2026-12-20 | [AutoCC: Automatic Discovery of Covert Channels in Time-Shared Hardware](historical/2023/10.md) | Bibliographie historique |
-| 2026-12-19 | [Formal Verification of the Heatseeker Technique for Detection of Code-Reuse Attacks](historical/2026/10.md) | Bibliographie historique |
-| 2026-12-19 | [Enabling Integrity Measurement for Secure Applications in the Enarx Framework](historical/2025/10.md) | Bibliographie historique |
-| 2026-12-19 | [DICEguard: enhancing DICE security for IoT devices with periodic memory forensics](historical/2024/05.md) | Bibliographie historique |
+| 2026-12-21 | [SoK: So, You Think You Know All About Secure Randomized Caches?](historical/2025/08.md) | Bibliographie historique |
+| 2026-12-21 | [Tag-based Two-path Data Cache Efficiently Achieves Cache Side Channel Attacks Immunity](historical/2025/05.md) | Bibliographie historique |
+| 2026-12-21 | [VeriCache: Formally Verified Fine-Grained Partitioned Cache for Side-Channel-Secure Enclaves](historical/2025/01.md) | Bibliographie historique |
+| 2026-12-21 | [SCAFinder: Formal Verification of Cache Fine-Grained Features for Side Channel Detection](historical/2024/08.md) | Bibliographie historique |
+| 2026-12-21 | [Flush-Reload Attack and its Mitigation on an FPGA Based Compressed Cache Design](historical/2021/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
