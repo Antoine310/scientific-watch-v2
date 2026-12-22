@@ -58,15 +58,19 @@
 | Ajout | Score | Publication | Conférence / Revue | Fiche scientifique |
 | --- | ---: | --- | --- | --- |
 | 2026-12-04 | 74/100 | [Memclave: Secure In-Memory Enclave for Untrusted Hosts](https://www.usenix.org/conference/usenixsecurity26/presentation/choudhari) | 35th USENIX Security Symposium | [Fiche](../historical/2026/08.md) |
+| 2026-12-22 | 74/100 | [Smile: Secure Memory Introspection for Live Enclave](https://doi.org/10.1109/SP46214.2022.9833714) | IEEE Symposium on Security and Privacy (S&P 2022) | [Fiche](../historical/2022/05.md) |
 | 2026-12-03 | 73/100 | [STEALTHMEM: System-Level Protection Against Cache-Based Side Channel Attacks in the Cloud](https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/kim) | 21st USENIX Security Symposium | [Fiche](../historical/2012/08.md) |
 | 2026-12-19 | 72/100 | [Enabling Integrity Measurement for Secure Applications in the Enarx Framework](https://doi.org/10.1007/s10922-025-09983-4) | Journal of Network and Systems Management | [Fiche](../historical/2025/10.md) |
+| 2026-12-22 | 72/100 | [Nighthawk: Zero-Copy Cache Quarantine for Invisible Speculation](https://doi.org/10.1109/LCA.2026.3677441) | IEEE Computer Architecture Letters | [Fiche](../historical/2026/03.md) |
 | 2026-12-18 | 72/100 | [RuntimeShield: Power Distribution Network-Based Root of Trust for Embedded System Security](https://doi.org/10.1109/HOST68814.2026.11604823) | 2026 IEEE International Symposium on Hardware Oriented Security and Trust (HOST) | [Fiche](../historical/2026/05.md) |
 | 2026-12-01 | 71/100 | [PROBE+DETECT+MITIGATE (PDM): Enabling Cloud Tenants to Self-Defend against Microarchitectural Attacks](https://www.usenix.org/conference/usenixsecurity26/presentation/daneshmand) | 35th USENIX Security Symposium | [Fiche](../historical/2026/08.md) |
 | 2026-11-28 | 70/100 | [SGX-Shield: Enabling Address Space Layout Randomization for SGX Programs](https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/sgx-shield-enabling-address-space-layout-randomization-sgx-programs/) | NDSS 2017 | [Fiche](../historical/2017/02.md) |
 | 2026-12-02 | 70/100 | [Shadows in Cipher Spaces: Exploiting Tweak Repetition in Hardware Memory Encryption](https://www.usenix.org/conference/usenixsecurity25/presentation/peng-wei) | 34th USENIX Security Symposium (USENIX Security 25) | [Fiche](../historical/2025/08.md) |
+| 2026-12-22 | 70/100 | [XCFI: Comprehensive Control-Flow Integrity for Arm TrustZone-M](https://www.usenix.org/conference/usenixsecurity26/presentation/gu-yunju) | 35th USENIX Security Symposium (USENIX Security 26) | [Fiche](../historical/2026/08.md) |
 | 2026-12-06 | 68/100 | [PISTIS: Trusted Computing Architecture for Low-end Embedded Systems](https://www.usenix.org/conference/usenixsecurity22/presentation/grisafi) | 31st USENIX Security Symposium | [Fiche](../historical/2022/08.md) |
 | 2026-12-03 | 68/100 | [Scheduler-based Defenses against Cross-VM Side-channels](https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/varadarajan) | 23rd USENIX Security Symposium | [Fiche](../historical/2014/08.md) |
 | 2026-12-19 | 68/100 | [T-RAID: TEE-based Remote Attestation for IoT Devices](https://doi.org/10.1007/978-3-031-09357-9_7) | EuroCybersec 2021 — Security in Computer and Information Sciences | [Fiche](../historical/2022/06.md) |
+| 2026-12-22 | 65/100 | [Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs](https://doi.org/10.1109/IOLTS60994.2024.10616067) | 2024 IEEE 30th International Symposium on On-Line Testing and Robust System Design (IOLTS) | [Fiche](../historical/2024/07.md) |
 | 2026-12-04 | 65/100 | [Limitations and Opportunities of Modern Hardware Isolation Mechanisms](https://www.usenix.org/conference/atc24/presentation/chen-xiangdong) | 2024 USENIX Annual Technical Conference | [Fiche](../historical/2024/07.md) |
 
 ## Principes de mise à jour
