@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-22 | [XCFI: Comprehensive Control-Flow Integrity for Arm TrustZone-M *(date indicative)*](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-22 | [Nighthawk: Zero-Copy Cache Quarantine for Invisible Speculation](historical/2026/03.md) | Bibliographie historique |
+| 2026-12-22 | [Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs *(date indicative)*](historical/2024/07.md) | Bibliographie historique |
+| 2026-12-22 | [Smile: Secure Memory Introspection for Live Enclave *(date indicative)*](historical/2022/05.md) | Bibliographie historique |
 | 2026-12-21 | [SoK: So, You Think You Know All About Secure Randomized Caches?](historical/2025/08.md) | Bibliographie historique |
-| 2026-12-21 | [Tag-based Two-path Data Cache Efficiently Achieves Cache Side Channel Attacks Immunity](historical/2025/05.md) | Bibliographie historique |
-| 2026-12-21 | [VeriCache: Formally Verified Fine-Grained Partitioned Cache for Side-Channel-Secure Enclaves](historical/2025/01.md) | Bibliographie historique |
-| 2026-12-21 | [SCAFinder: Formal Verification of Cache Fine-Grained Features for Side Channel Detection](historical/2024/08.md) | Bibliographie historique |
-| 2026-12-21 | [Flush-Reload Attack and its Mitigation on an FPGA Based Compressed Cache Design](historical/2021/04.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
