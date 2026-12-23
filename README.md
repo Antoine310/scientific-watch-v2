@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-22 | [XCFI: Comprehensive Control-Flow Integrity for Arm TrustZone-M *(date indicative)*](historical/2026/08.md) | Bibliographie historique |
-| 2026-12-22 | [Nighthawk: Zero-Copy Cache Quarantine for Invisible Speculation](historical/2026/03.md) | Bibliographie historique |
-| 2026-12-22 | [Hardware Accelerator for FIPS 202 Hash Functions in Post-Quantum Ready SoCs *(date indicative)*](historical/2024/07.md) | Bibliographie historique |
-| 2026-12-22 | [Smile: Secure Memory Introspection for Live Enclave *(date indicative)*](historical/2022/05.md) | Bibliographie historique |
-| 2026-12-21 | [SoK: So, You Think You Know All About Secure Randomized Caches?](historical/2025/08.md) | Bibliographie historique |
+| 2026-12-23 | [RSCAAT: A Recursive Mechanism to Mitigate Cache Side Channel Attacks](historical/2026/04.md) | Bibliographie historique |
+| 2026-12-23 | [SeqAss: Using SeqUential Associative Caches to Mitigate Conflict-Based Cache Attacks with Reduced Cache Misses and Performance Overhead](historical/2026/01.md) | Bibliographie historique |
+| 2026-12-23 | [PIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Partial Indirect Replacement](historical/2026/01.md) | Bibliographie historique |
+| 2026-12-23 | [Detecting and Mitigating Conflict-Based Cache Side-Channel Attacks by Monitoring Ping-Pong Accesses Patterns](historical/2025/11.md) | Bibliographie historique |
+| 2026-12-23 | [EMAClave: An Efficient Memory Authentication for RISCV Enclaves](historical/2024/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
