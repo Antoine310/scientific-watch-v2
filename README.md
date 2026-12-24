@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-23 | [RSCAAT: A Recursive Mechanism to Mitigate Cache Side Channel Attacks](historical/2026/04.md) | Bibliographie historique |
-| 2026-12-23 | [SeqAss: Using SeqUential Associative Caches to Mitigate Conflict-Based Cache Attacks with Reduced Cache Misses and Performance Overhead](historical/2026/01.md) | Bibliographie historique |
-| 2026-12-23 | [PIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Partial Indirect Replacement](historical/2026/01.md) | Bibliographie historique |
-| 2026-12-23 | [Detecting and Mitigating Conflict-Based Cache Side-Channel Attacks by Monitoring Ping-Pong Accesses Patterns](historical/2025/11.md) | Bibliographie historique |
-| 2026-12-23 | [EMAClave: An Efficient Memory Authentication for RISCV Enclaves](historical/2024/01.md) | Bibliographie historique |
+| 2026-12-24 | [ClearCache: configurable, lightweight, and accurate cache side-channel attack detection](historical/2026/03.md) | Bibliographie historique |
+| 2026-12-24 | [GIR-Cache: Mitigating Conflict-Based Cache Side-Channel Attacks via Global Indirect Replacement](historical/2025/10.md) | Bibliographie historique |
+| 2026-12-24 | [Securing Nested Attestation of Confidential Serverless Computing without Intra-Enclave Isolation](historical/2025/04.md) | Bibliographie historique |
+| 2026-12-24 | [IE-Cache: Counteracting Eviction-Based Cache Side-Channel Attacks Through Indirect Eviction](historical/2020/09.md) | Bibliographie historique |
+| 2026-12-24 | [Enabling Hardware Randomization Across the Cache Hierarchy in Linux-Class Processors](historical/2020/05.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
