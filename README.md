@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-25 | [From Entropy to Leakage: A Unified Methodology for Security Evaluation of Caches](historical/2026/04.md) | Bibliographie historique |
-| 2026-12-25 | [Large Pages, Large Leaks? Hugepage-Induced Side-Channels vs. Performance Improvements in Cryptographic Computations](historical/2025/12.md) | Bibliographie historique |
-| 2026-12-25 | [Last-Level Cache Side-Channel Attacks Are Feasible in the Modern Public Cloud](historical/2024/04.md) | Bibliographie historique |
-| 2026-12-25 | [The Gates of Time: Improving Cache Attacks with Transient Execution](historical/2023/08.md) | Bibliographie historique |
-| 2026-12-25 | [PhantomCache: Obfuscating Cache Conflicts with Localized Randomization](historical/2020/02.md) | Bibliographie historique |
+| 2026-12-26 | [SSBench: Automated Characterization of Memory Dependence Predictors on Modern CPUs](historical/2026/08.md) | Bibliographie historique |
+| 2026-12-26 | [ZenLeak: Practical Last-Level Cache Side-Channel Attacks on AMD Zen Processors](historical/2025/09.md) | Bibliographie historique |
+| 2026-12-26 | [Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone](historical/2024/01.md) | Bibliographie historique |
+| 2026-12-26 | [Seeds of SEED: H²Cache: Building a Hybrid Randomized Cache Hierarchy for Mitigating Cache Side-Channel Attacks](historical/2021/01.md) | Bibliographie historique |
+| 2026-12-26 | [Bespoke Cache Enclaves: Fine-Grained and Scalable Isolation from Cache Side-Channels via Flexible Set-Partitioning](historical/2021/01.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
