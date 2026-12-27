@@ -4,7 +4,7 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 > **Attention :** dates provenant de calendriers communautaires. Vérifier impérativement les échéances sur le site officiel avant toute soumission. Les rangs CORE affichés sont **indicatifs** et ne constituent pas une vérification du classement ICORE 2026.
 
-**Actualisé le :** 20/12/2026 · **Fuseau horaire des échéances :** Europe/Paris (conversion lorsque le flux fournit un fuseau).
+**Actualisé le :** 27/12/2026 · **Fuseau horaire des échéances :** Europe/Paris (conversion lorsque le flux fournit un fuseau).
 
 [Consulter le classement officiel ICORE](https://portal.core.edu.au/conf-ranks/?by=all) · [Research Conference Deadlines](https://conference-deadlines.github.io/) · [Security Deadlines](https://sec-deadlines.github.io/)
 
@@ -26,7 +26,7 @@ Domaines : sécurité matérielle, architecture, cybersécurité, cryptographie 
 
 | Conférence | Rang CORE¹ | Soumission article | Dates de la conférence | Lieu | Site |
 |---|---|---|---|---|---|
-| EuroSys 2027 | A | 25/09/2026 | April 19-23, 2027 | Rabat, Morocco | [Officiel](https://2027.eurosys.org/) |
+| EuroSys 2027 | A | 25/09/2026 | April 19-22, 2027 | Rabat, Morocco | [Officiel](https://2027.eurosys.org/) |
 | MICRO 2026 | A | 08/04/2026 | November 2-4, 2026 | Athens, Greece | [Officiel](https://microarch.org/micro59/) |
 | ASPLOS 2027 | Non renseigné | 10/09/2026 | April 11-15, 2027 | Heraklion, Crete, Greece | [Officiel](https://www.asplos-conference.org/asplos2027/cfp/) |
 | HPCA 2027 | Non renseigné | 01/08/2026 | March 20-24, 2027 | Salt Lake City, Utah | [Officiel](https://conf.researchr.org/home/hpca-2027) |
