@@ -32,6 +32,7 @@
 ## Rapports hebdomadaires
 
 <!-- SCIENTIFIC-WATCH-REPORTS:START -->
+- **2026 — semaine 52** : [1 publication(s)](reports/2026/week-52.md)
 - **2026 — semaine 51** : [2 publication(s)](reports/2026/week-51.md)
 - **2026 — semaine 50** : [0 publication(s)](reports/2026/week-50.md)
 - **2026 — semaine 49** : [2 publication(s)](reports/2026/week-49.md)
