@@ -22,11 +22,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-26 | [SSBench: Automated Characterization of Memory Dependence Predictors on Modern CPUs](historical/2026/08.md) | Bibliographie historique |
-| 2026-12-26 | [ZenLeak: Practical Last-Level Cache Side-Channel Attacks on AMD Zen Processors](historical/2025/09.md) | Bibliographie historique |
-| 2026-12-26 | [Prime+Reset: Introducing A Novel Cross-World Covert-Channel Through Comprehensive Security Analysis on ARM TrustZone](historical/2024/01.md) | Bibliographie historique |
-| 2026-12-26 | [Seeds of SEED: H²Cache: Building a Hybrid Randomized Cache Hierarchy for Mitigating Cache Side-Channel Attacks](historical/2021/01.md) | Bibliographie historique |
-| 2026-12-26 | [Bespoke Cache Enclaves: Fine-Grained and Scalable Isolation from Cache Side-Channels via Flexible Set-Partitioning](historical/2021/01.md) | Bibliographie historique |
+| 2026-12-27 | [Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads *(date indicative)*](historical/2025/12.md) | Bibliographie historique |
+| 2026-12-27 | [HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks](historical/2023/11.md) | Bibliographie historique |
+| 2026-12-27 | [Fast, Robust and Accurate Detection of Cache-based Spectre Attack Phases](historical/2022/10.md) | Bibliographie historique |
+| 2026-12-27 | [A Quantum-Resistant and Fast Secure Boot for IoT Devices Using Hash-Based Signatures and SRAM PUFs](historical/2022/06.md) | Bibliographie historique |
+| 2026-12-27 | [Performance-Enhanced Integrity Verification for Large Memories *(date indicative)*](historical/2021/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
