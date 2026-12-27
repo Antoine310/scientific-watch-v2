@@ -13,10 +13,9 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-27 | [CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework](reports/2026/week-52.md) | Rapport hebdomadaire |
 | 2026-12-20 | [A Systematic Understanding of Hidden PMU Events: the Good, the Bad, and the Ugly](scholar/README.md) | Google Scholar |
 | 2026-12-20 | [NESTOR: A Wise Counsellor for Building the Cloud-Edge Trust Plane](scholar/README.md) | Google Scholar |
-| 2026-12-20 | [Enhancing Boot Time Security in RISC-V Leveraging Keccak Hardware Accelerator](reports/2026/week-51.md) | Rapport hebdomadaire |
-| 2026-12-20 | [Multi-Granular Information Flow Tracking for Mitigating Runtime Malicious Data Flows in RISC-V-Based SoCs](reports/2026/week-51.md) | Rapport hebdomadaire |
 
 ### Bibliographie historique
 
