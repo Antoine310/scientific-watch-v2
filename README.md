@@ -14,18 +14,16 @@
 | Ajout | Publication | Source |
 | --- | --- | --- |
 | 2026-12-27 | [CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework](reports/2026/week-52.md) | Rapport hebdomadaire |
-| 2026-12-20 | [A Systematic Understanding of Hidden PMU Events: the Good, the Bad, and the Ugly](scholar/README.md) | Google Scholar |
-| 2026-12-20 | [NESTOR: A Wise Counsellor for Building the Cloud-Edge Trust Plane](scholar/README.md) | Google Scholar |
 
 ### Bibliographie historique
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-28 | [LAPE: A Lightweight Attestation of Program Execution Scheme for Bare-Metal Systems *(date indicative)*](historical/2020/12.md) | Bibliographie historique |
+| 2026-12-28 | [PHMon: A Programmable Hardware Monitor and Its Security Use Cases *(date indicative)*](historical/2020/08.md) | Bibliographie historique |
 | 2026-12-27 | [Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads *(date indicative)*](historical/2025/12.md) | Bibliographie historique |
 | 2026-12-27 | [HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks](historical/2023/11.md) | Bibliographie historique |
 | 2026-12-27 | [Fast, Robust and Accurate Detection of Cache-based Spectre Attack Phases](historical/2022/10.md) | Bibliographie historique |
-| 2026-12-27 | [A Quantum-Resistant and Fast Secure Boot for IoT Devices Using Hash-Based Signatures and SRAM PUFs](historical/2022/06.md) | Bibliographie historique |
-| 2026-12-27 | [Performance-Enhanced Integrity Verification for Large Memories *(date indicative)*](historical/2021/09.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
