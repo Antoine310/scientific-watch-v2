@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-29 | [Double Trouble: Combined Heterogeneous Attacks on Non-Inclusive Cache Hierarchies](historical/2022/08.md) | Bibliographie historique |
+| 2026-12-29 | [Prime+Scope: Overcoming the Observer Effect for High-Precision Cache Contention Attacks](historical/2021/11.md) | Bibliographie historique |
+| 2026-12-29 | [Systematic Analysis of Randomization-based Protected Cache Architectures](historical/2021/08.md) | Bibliographie historique |
 | 2026-12-28 | [LAPE: A Lightweight Attestation of Program Execution Scheme for Bare-Metal Systems *(date indicative)*](historical/2020/12.md) | Bibliographie historique |
 | 2026-12-28 | [PHMon: A Programmable Hardware Monitor and Its Security Use Cases *(date indicative)*](historical/2020/08.md) | Bibliographie historique |
-| 2026-12-27 | [Full Trust Alchemist: Reforging Attestation for Cloud-based Confidential Workloads *(date indicative)*](historical/2025/12.md) | Bibliographie historique |
-| 2026-12-27 | [HidFix: Efficient Mitigation of Cache-Based Spectre Attacks Through Hidden Rollbacks](historical/2023/11.md) | Bibliographie historique |
-| 2026-12-27 | [Fast, Robust and Accurate Detection of Cache-based Spectre Attack Phases](historical/2022/10.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
