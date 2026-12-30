@@ -83,7 +83,7 @@ Ces archives sont enrichies progressivement. Le rattrapage OpenAlex n’est pas 
 - [2024-01 — 12 publication(s)](historical/2024/01.md)
 - [2023-12 — 12 publication(s)](historical/2023/12.md)
 - [2023-11 — 12 publication(s)](historical/2023/11.md)
-- [2023-10 — 17 publication(s)](historical/2023/10.md)
+- [2023-10 — 18 publication(s)](historical/2023/10.md)
 - [2023-09 — 11 publication(s)](historical/2023/09.md)
 - [2023-08 — 10 publication(s)](historical/2023/08.md)
 - [2023-07 — 15 publication(s)](historical/2023/07.md)
