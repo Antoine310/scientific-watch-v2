@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2026-12-31 | [BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow](historical/2026/12.md) | Bibliographie historique |
+| 2026-12-31 | [ISI: A New Tool for Instruction Integrity against Fault Injection Attacks Using Low-Latency MAC *(date indicative)*](historical/2026/07.md) | Bibliographie historique |
+| 2026-12-31 | [On The Effect of Replacement Policies on The Security of Randomized Cache Architectures](historical/2024/07.md) | Bibliographie historique |
 | 2026-12-30 | [Cryonics: Trustworthy Function-as-a-Service using Snapshot-based Enclaves](historical/2023/10.md) | Bibliographie historique |
 | 2026-12-29 | [Double Trouble: Combined Heterogeneous Attacks on Non-Inclusive Cache Hierarchies](historical/2022/08.md) | Bibliographie historique |
-| 2026-12-29 | [Prime+Scope: Overcoming the Observer Effect for High-Precision Cache Contention Attacks](historical/2021/11.md) | Bibliographie historique |
-| 2026-12-29 | [Systematic Analysis of Randomization-based Protected Cache Architectures](historical/2021/08.md) | Bibliographie historique |
-| 2026-12-28 | [LAPE: A Lightweight Attestation of Program Execution Scheme for Bare-Metal Systems *(date indicative)*](historical/2020/12.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
