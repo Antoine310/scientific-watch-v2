@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
-| 2026-12-31 | [BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow](historical/2026/12.md) | Bibliographie historique |
-| 2026-12-31 | [ISI: A New Tool for Instruction Integrity against Fault Injection Attacks Using Low-Latency MAC *(date indicative)*](historical/2026/07.md) | Bibliographie historique |
-| 2026-12-31 | [On The Effect of Replacement Policies on The Security of Randomized Cache Architectures](historical/2024/07.md) | Bibliographie historique |
-| 2026-12-30 | [Cryonics: Trustworthy Function-as-a-Service using Snapshot-based Enclaves](historical/2023/10.md) | Bibliographie historique |
-| 2026-12-29 | [Double Trouble: Combined Heterogeneous Attacks on Non-Inclusive Cache Hierarchies](historical/2022/08.md) | Bibliographie historique |
+| 2027-01-01 | [Secure and Scalable TLB Partitioning Against Timing Side-Channel Attacks](historical/2025/10.md) | Bibliographie historique |
+| 2027-01-01 | [RECAST: Mitigating Conflict-Based Cache Attacks Through Fine-Grained Dynamic Mapping](historical/2024/01.md) | Bibliographie historique |
+| 2027-01-01 | [TLB;DR: Enhancing TLB-based Attacks with TLB Desynchronized Reverse Engineering *(date indicative)*](historical/2022/08.md) | Bibliographie historique |
+| 2027-01-01 | [Mind the Gap: Studying the Insecurity of Provably Secure Embedded Trusted Execution Architectures](historical/2022/05.md) | Bibliographie historique |
+| 2027-01-01 | [CrossTalk: Speculative Data Leaks Across Cores Are Real *(date indicative)*](historical/2021/05.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
