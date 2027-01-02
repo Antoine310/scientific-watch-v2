@@ -19,11 +19,11 @@
 
 | Ajout | Publication | Source |
 | --- | --- | --- |
+| 2027-01-02 | [Architectural Mimicry: Innovative Instructions to Efficiently Address Control-Flow Leakage in Data-Oblivious Programs](historical/2024/01.md) | Bibliographie historique |
+| 2027-01-02 | [Secure-by-Construction Design Methodology for CPUs: Implementing Secure Speculation on the RTL](historical/2023/01.md) | Bibliographie historique |
+| 2027-01-02 | [Efficient Protection Mechanism for CPU Cache Flush Instruction Based Attacks](historical/2022/11.md) | Bibliographie historique |
+| 2027-01-02 | [exLCL for defense against spectre attacks](historical/2021/11.md) | Bibliographie historique |
 | 2027-01-01 | [Secure and Scalable TLB Partitioning Against Timing Side-Channel Attacks](historical/2025/10.md) | Bibliographie historique |
-| 2027-01-01 | [RECAST: Mitigating Conflict-Based Cache Attacks Through Fine-Grained Dynamic Mapping](historical/2024/01.md) | Bibliographie historique |
-| 2027-01-01 | [TLB;DR: Enhancing TLB-based Attacks with TLB Desynchronized Reverse Engineering *(date indicative)*](historical/2022/08.md) | Bibliographie historique |
-| 2027-01-01 | [Mind the Gap: Studying the Insecurity of Provably Secure Embedded Trusted Execution Architectures](historical/2022/05.md) | Bibliographie historique |
-| 2027-01-01 | [CrossTalk: Speculative Data Leaks Across Cores Are Real *(date indicative)*](historical/2021/05.md) | Bibliographie historique |
 <!-- SCIENTIFIC-WATCH-DASHBOARD:END -->
 
 ## Rapports hebdomadaires
